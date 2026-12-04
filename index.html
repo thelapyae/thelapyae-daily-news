@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၃။">
-<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၃</title>
+<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၄။">
+<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၄</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,8 +52,8 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
 
 <main class="wrap">
   <section class="feed-head">
-    <span class="eyebrow">ကြာသပတေးနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၃</span>
-    <div class="date-en">Thursday, December 3, 2026</div>
+    <span class="eyebrow">သောကြာနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၄</span>
+    <div class="date-en">Friday, December 4, 2026</div>
     <h1>ယနေ့ထိပ်တန်းဆောင်းပါးများ</h1>
   </section>
 
@@ -61,20 +61,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">01</span>
       <div>
-        <h2 class="story-title">WireGuard — post-quantum key exchange နှင့် WireGuard v2 လမ်းညွှန်ချက်</h2>
-        <span class="src">lists.zx2c4.com</span>
+        <h2 class="story-title">RTX 4090 တစ်လုံးတည်းဖြင့် DeepSeek-v4.1-Flash (748B) ကို မပြင်ဘဲ run ခြင်း</h2>
+        <span class="src">axel-labs.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Jason Donenfeld က WireGuard ၏ လက်ရှိ post-quantum key exchange ယန္တရားများကို အသေးစိတ်ဖော်ပြထားပြီး WireGuard v2 အတွက် architecture ဦးတည်ချက်ကို ရှင်းပြသည်။</p>
+          <p>Axel Labs က consumer GPU RTX 4090 တစ်လုံးတည်းပေါ်တွင် 748B DeepSeek-v4.1-Flash မော်ဒယ်ကို မပြင်ဘဲ လည်ပတ်နိုင်ကြောင်း ဖော်ပြသည်။ Extreme weight paging၊ sparse MoE routing offload နှင့် activation compression ကို အသုံးပြုထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>WireGuard post-quantum key exchange</li>
-            <li>WireGuard v2 architecture roadmap</li>
-            <li>Applied cryptographic protocol design</li>
+            <li>Extreme weight paging</li>
+            <li>Sparse MoE routing offload</li>
+            <li>Activation compression</li>
+            <li>Single consumer GPU (RTX 4090)</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">မူရင်း mailing list ပို့စ် ↗</a>
+          <a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">မူရင်းသုတေသန ↗</a>
         </div>
       </div>
     </article>
@@ -82,21 +83,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">02</span>
       <div>
-        <h2 class="story-title">Agent harness များအတွက် eBPF ကဲ့သို့ runtime policy verification</h2>
-        <span class="src">ut-infraai.github.io</span>
+        <h2 class="story-title">Tailscale v1.106 — WireGuard mesh တွင် post-quantum key exchange</h2>
+        <span class="src">tailscale.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>သုတေသီများက autonomous agent harness များအတွက် dynamic policy verification ကို အဆိုပြုထားသည်။ Real-time safety နှင့် execution sandboxing အတွက် kernel instrumentation ဖြစ်သော eBPF နှင့် ဆင်တူသော architecture ကို ဥပမာပြုထားသည်။</p>
+          <p>Tailscale သည် WireGuard အခြေပြု mesh overlay network တွင် hybrid post-quantum key encapsulation (ML-KEM / Kyber) ကို ပေါင်းစပ်ထားသည်။ Harvest-now-decrypt-later ခြိမ်းခြောက်မှုမှ traffic ကို ကာကွယ်ရန် ရည်ရွယ်သည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Agent harness runtime policy</li>
-            <li>eBPF-style kernel instrumentation</li>
-            <li>Dynamic policy verification</li>
-            <li>Execution sandboxing</li>
+            <li>Hybrid post-quantum key encapsulation</li>
+            <li>ML-KEM (Kyber)</li>
+            <li>WireGuard mesh overlay</li>
+            <li>Harvest-now-decrypt-later mitigation</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">မူရင်းဆောင်းပါး ↗</a>
+          <a href="https://tailscale.com/blog/pqc-key-exchange">မူရင်းဘလော့ဂ် ↗</a>
         </div>
       </div>
     </article>
@@ -104,21 +105,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">03</span>
       <div>
-        <h2 class="story-title">Filippo Valsorda — NSA PQC advisory ကို ခွဲခြမ်းစိတ်ဖြာချက်</h2>
-        <span class="src">words.filippo.io</span>
+        <h2 class="story-title">Cloudflare — 2027 တွင် full post-quantum သို့ ရောက်ရှိရန် လမ်းပြမြေပုံ</h2>
+        <span class="src">blog.cloudflare.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Cryptographer Filippo Valsorda က post-quantum cryptography သို့ ချက်ချင်းပြောင်းရန် NSA ၏ လမ်းညွှန်ချက်ကို ခွဲခြမ်းစိတ်ဖြာထားသည်။ Key encapsulation (ML-KEM) နှင့် forward secrecy ဆိုင်ရာ ဦးစားပေးမှုများကို ဖော်ပြသည်။</p>
+          <p>Cloudflare က “Project Quantum Leap” ကို ဖော်ပြထားသည်။ Internal edge-to-origin link များ၊ TLS termination များနှင့် cryptographic primitive များအားလုံးကို 2027 မတိုင်မီ NIST စံသတ်မှတ်ထားသော post-quantum algorithm များသို့ ပြောင်းရွှေ့မည်ဖြစ်သည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Post-quantum migration priorities</li>
-            <li>Key encapsulation (ML-KEM)</li>
-            <li>Forward secrecy</li>
-            <li>Cryptographic threat modeling</li>
+            <li>Edge-to-origin post-quantum links</li>
+            <li>TLS termination migration</li>
+            <li>NIST-standardized primitives</li>
+            <li>2027 migration target</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://words.filippo.io/nsa-advisory/">မူရင်းဆောင်းပါး ↗</a>
+          <a href="https://blog.cloudflare.com/project-quantum-leap/">မူရင်းဘလော့ဂ် ↗</a>
         </div>
       </div>
     </article>
@@ -126,21 +127,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">04</span>
       <div>
-        <h2 class="story-title">Nvidia နှင့် SpaceX — orbital datacenter အတွက် ပူးပေါင်းဆောင်ရွက်ခြင်း</h2>
-        <span class="src">nextplatform.com</span>
+        <h2 class="story-title">Memtest86+ v9.10 — multi-socket NUMA အတွက် ပံ့ပိုးမှု</h2>
+        <span class="src">github.com/memtest86plus</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>SpaceX ၏ orbital deployment အတွက် radiation-hardened နှင့် ကျစ်လျစ်သော Nvidia compute cluster များကို ဒီဇိုင်းထုတ်ထားသည်။ Low Earth orbit တွင် high-bandwidth downlink data ကို လုပ်ဆောင်ရန် ရည်ရွယ်သည်။</p>
+          <p>Open-source memory diagnostic utility ဖြစ်သော Memtest86+ v9.10 တွင် explicit NUMA domain awareness၊ multi-socket memory controller pinning နှင့် cache-coherent topology scanning တို့ ပါဝင်လာသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Radiation-hardened compute clusters</li>
-            <li>Orbital datacenter architecture</li>
-            <li>High-bandwidth downlink processing</li>
-            <li>Low Earth orbit deployment</li>
+            <li>NUMA domain awareness</li>
+            <li>Multi-socket memory controller pinning</li>
+            <li>Cache-coherent topology scanning</li>
+            <li>Memory diagnostics</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">မူရင်းသတင်း ↗</a>
+          <a href="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">မူရင်း release ↗</a>
         </div>
       </div>
     </article>
@@ -148,21 +149,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">05</span>
       <div>
-        <h2 class="story-title">Steve Yegge — multi-agent coding factory ဗိသုကာ</h2>
-        <span class="src">twitter.com/Steve_Yegge</span>
+        <h2 class="story-title">MiniMax-M4 — native multimodal MoE open-weights မော်ဒယ်</h2>
+        <span class="src">github.com/MiniMax-AI</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Steve Yegge က တစ်နှစ်တာ ပြုပြင်မွမ်းမံမှုအပြီး ၎င်း၏ production agent factory ဗိသုကာကို ရှင်းပြသည်။ Attention bottleneck၊ verification pipeline နှင့် agent orchestration တို့ကို ခွဲခြမ်းထားသည်။</p>
+          <p>MiniMax က open-weights Mixture-of-Experts (MoE) architecture ရှိ MiniMax-M4 ကို ထုတ်ပြန်သည်။ Text၊ vision နှင့် audio latent token များအတွက် native multimodal cross-attention layer များ ပါဝင်သည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Multi-agent coding factory</li>
-            <li>Attention bottleneck analysis</li>
-            <li>Verification pipeline</li>
-            <li>Agent orchestration</li>
+            <li>Mixture-of-Experts architecture</li>
+            <li>Native multimodal cross-attention</li>
+            <li>Joint text, vision and audio latent tokens</li>
+            <li>Open-weights release</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://twitter.com/Steve_Yegge/status/2127977854944288923">မူရင်းပို့စ် ↗</a>
+          <a href="https://github.com/MiniMax-AI/MiniMax-M4">မူရင်း repository ↗</a>
         </div>
       </div>
     </article>
@@ -170,21 +171,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">06</span>
       <div>
-        <h2 class="story-title">Amber Eye — Slay the Spire အတွက် RL self-play engine</h2>
-        <span class="src">8e9f.github.io</span>
+        <h2 class="story-title">Sebastian Raschka — open-weight နှင့် closed frontier model ကြား ကွာဟချက်</h2>
+        <span class="src">sebastianraschka.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Amber Eye သည် reinforcement learning အခြေခံ self-play game engine ဖြစ်သည်။ Neural Monte Carlo tree search နှင့် state evaluation မှတစ်ဆင့် ထိပ်တန်းလူသားကစားသမားအဆင့်သို့ ရောက်ရှိကြောင်း ဖော်ပြထားပြီး run 100 တွင် win rate 90% ရှိသည်ဟု ဆိုသည်။</p>
+          <p>Sebastian Raschka က parameter efficiency၊ distillation scaling law များနှင့် open-weight foundation model များနှင့် frontier API ပေးစွမ်းချက်များကြား architecture ကွဲပြားမှုကို ခွဲခြမ်းစိတ်ဖြာထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Reinforcement learning self-play</li>
-            <li>Neural Monte Carlo tree search</li>
-            <li>State evaluation</li>
-            <li>90% win rate across 100 runs</li>
+            <li>Parameter efficiency</li>
+            <li>Distillation scaling laws</li>
+            <li>Open-weight vs frontier API architecture</li>
+            <li>Frontier benchmarking</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://8e9f.github.io/amber_eye/">မူရင်းစာမျက်နှာ ↗</a>
+          <a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">မူရင်းဆောင်းပါး ↗</a>
         </div>
       </div>
     </article>
@@ -192,21 +193,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">07</span>
       <div>
-        <h2 class="story-title">E-ink computing စိန်ခေါ်မှု — latency၊ refresh နှင့် driver ပြဿနာများ</h2>
-        <span class="src">riddle.press</span>
+        <h2 class="story-title">Qwen4-35B-A3B — token တစ်ခုလျှင် active 3B parameter ဖြင့် MoE architecture</h2>
+        <span class="src">huggingface.co/Qwen</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>အပြန်အလှန်လုပ်ဆောင်နိုင်သော E-ink developer workstation အတွက် latency ပိတ်ဆို့မှု၊ memory refresh rate၊ custom controller firmware နှင့် Linux display driver များကို နက်နက်ရှိုင်းရှိုင်း ခွဲခြမ်းထားသည်။</p>
+          <p>Alibaba က Hugging Face တွင် Qwen4-35B-A3B ကို ထုတ်ပြန်ထားသည်။ Token တစ်ခုစီအတွက် active 3B parameter subset ကို အသုံးပြုခြင်းဖြင့် commodity inference hardware ပေါ်တွင် frontier-grade throughput ရရှိရန် ရည်ရွယ်သည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>E-ink display latency</li>
-            <li>Memory refresh rate</li>
-            <li>Custom controller firmware</li>
-            <li>Linux display drivers</li>
+            <li>Mixture-of-Experts architecture</li>
+            <li>Active 3B parameter subset per token</li>
+            <li>Commodity inference hardware</li>
+            <li>Open model release on Hugging Face</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://riddle.press/the-e-ink-computing-challenge/">မူရင်းဆောင်းပါး ↗</a>
+          <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">မူရင်း model page ↗</a>
         </div>
       </div>
     </article>
@@ -214,21 +215,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">08</span>
       <div>
-        <h2 class="story-title">NSA — post-quantum migration အတွက် ချက်ချင်း advisory</h2>
-        <span class="src">nsa.gov</span>
+        <h2 class="story-title">Laravel for COBOL — mainframe COBOL runtime အတွက် modern scaffolding</h2>
+        <span class="src">github.com/pihedy</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>NSA က classical public-key cryptography မှ NIST စံသတ်မှတ်ထားသော post-quantum algorithm များသို့ ကူးပြောင်းရန် အချိန်ဇယားကို ဖော်ပြထားသည်။ Harvest-now-decrypt-later ခြိမ်းခြောက်မှုကို တုံ့ပြန်ရန် ရည်ရွယ်သည်။</p>
+          <p>Enterprise mainframe COBOL runtime အတွက် routing၊ dependency injection နှင့် testing pattern များကို ယူဆောင်လာသော စီမံကိန်းဖြစ်သည်။ Modern application scaffolding ကို legacy system များသို့ ချဲ့ထွင်ထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Classical to post-quantum transition</li>
-            <li>NIST-standardized algorithms</li>
-            <li>Harvest-now-decrypt-later threat</li>
-            <li>Transition timeline</li>
+            <li>COBOL mainframe runtime</li>
+            <li>Routing and dependency injection</li>
+            <li>Testing patterns</li>
+            <li>Legacy system modernization</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">မူရင်းထုတ်ပြန်ချက် ↗</a>
+          <a href="https://github.com/pihedy/laravel-cobol">မူရင်း repository ↗</a>
         </div>
       </div>
     </article>
