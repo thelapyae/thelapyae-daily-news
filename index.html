@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၈။">
-<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၈</title>
+<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၉။">
+<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၉</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,8 +52,8 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
 
 <main class="wrap">
   <section class="feed-head">
-    <span class="eyebrow">အင်္ဂါနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၈</span>
-    <div class="date-en">Tuesday, December 8, 2026</div>
+    <span class="eyebrow">ဗုဒ္ဓဟူးနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၉</span>
+    <div class="date-en">Wednesday, December 9, 2026</div>
     <h1>ယနေ့ထိပ်တန်းဆောင်းပါးများ</h1>
   </section>
 
@@ -61,21 +61,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">01</span>
       <div>
-        <h2 class="story-title">Linux kernel — SO_REUSEPORT မှတစ်ဆင့် unprivileged TCP port hijacking</h2>
-        <span class="src">openwall.com</span>
+        <h2 class="story-title">Google Anneal — Rust အတွက် Lean 4 ဖြင့် formal verification</h2>
+        <span class="src">github.com/google</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Linux kernel 4.11 မှစ၍ network stack တွင် privilege boundary အားနည်းချက်ကို ခွဲခြမ်းထားသည်။ Socket table lookup နှင့် SO_REUSEPORT group allocation တွင် race condition များမှတစ်ဆင့် unprivileged local user များက bound TCP port များကို ဖမ်းယူနိုင်ကြောင်း ဖော်ပြသည်။</p>
+          <p>Google က Anneal ကို open-source ထုတ်ပြန်ထားသည်။ Rust MIR ကို formal Lean 4 representation အဖြစ် ထုတ်ယူပြီး memory safety invariant၊ functional correctness နှင့် concurrency property များကို theorem proving ဖြင့် စစ်ဆေးနိုင်စေသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>SO_REUSEPORT privilege boundary</li>
-            <li>Race condition in socket table lookup</li>
-            <li>Unprivileged local port hijacking</li>
-            <li>Affects kernels 4.11 and later</li>
+            <li>Rust MIR extraction</li>
+            <li>Lean 4 formal representation</li>
+            <li>Memory safety invariants</li>
+            <li>Concurrency property verification</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">မူရင်း oss-security ပို့စ် ↗</a>
+          <a href="https://github.com/google/anneal">မူရင်း repository ↗</a>
         </div>
       </div>
     </article>
@@ -83,21 +83,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">02</span>
       <div>
-        <h2 class="story-title">Linux Netfilter — IPv6 extension header ကြောင့် firewall bypass</h2>
-        <span class="src">orca.security</span>
+        <h2 class="story-title">Chrome — config signing ကို ML-DSA + P-256 hybrid သို့ ပြောင်းခြင်း</h2>
+        <span class="src">twitter.com/paulmillr</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Netfilter connection tracking တွင် fragmented IPv6 extension header များကို conntrack state machine က ကိုင်တွယ်ပုံ အမှားကြောင့် stateful firewall rule များကို crafted packet sequence ဖြင့် ကျော်နိုင်ကြောင်း ခွဲခြမ်းထားသည်။ အနှစ် 20 ကျော်ရှိသော flaw ဖြစ်သည်။</p>
+          <p>Chromium infrastructure သည် internal component နှင့် configuration update signature verification ကို raw NIST P-256 မှ ML-DSA (FIPS 204 / Dilithium) ပါဝင်သော hybrid post-quantum scheme သို့ ပြောင်းနေသည်။ Harvest-now-decrypt-later တိုက်ခိုက်မှုကို ကာကွယ်ရန် ဖြစ်သည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Netfilter connection tracking</li>
-            <li>Fragmented IPv6 extension headers</li>
-            <li>Conntrack state machine handling</li>
-            <li>Stateful firewall bypass</li>
+            <li>Hybrid ML-DSA and P-256 signatures</li>
+            <li>FIPS 204 (Dilithium)</li>
+            <li>Update signature verification</li>
+            <li>Harvest-now-decrypt-later mitigation</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/">မူရင်းဘလော့ဂ် ↗</a>
+          <a href="https://twitter.com/paulmillr/status/2129049156719427881">မူရင်းပို့စ် ↗</a>
         </div>
       </div>
     </article>
@@ -105,21 +105,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">03</span>
       <div>
-        <h2 class="story-title">Zoom proprietary video codec တွင် zero-day RCE</h2>
-        <span class="src">mrbruh.com</span>
+        <h2 class="story-title">LLM cryptanalysis ကို ကန့်သတ်ခြင်းက defensive auditability ကို ထိခိုက်စေနိုင်</h2>
+        <span class="src">web.eecs.umich.edu</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Zoom ၏ custom RTP media parsing pipeline ကို reverse engineering ပြုလုပ်ထားသည်။ Malformed video stream packet များမှတစ်ဆင့် integer overflow ကြောင့် heap corruption နှင့် remote code execution ဖြစ်နိုင်ကြောင်း ဖော်ပြသည်။</p>
+          <p>Cryptographer Paul Grubbs က LLM ကို cryptanalytic သုတေသနအတွက် ကျယ်ကျယ်ပြန့်ပြန့် ကန့်သတ်ခြင်းကို ဆန့်ကျင်ထားသည်။ Legacy protocol များရှိ implementation flaw များကို ရှာဖွေရာတွင် frontier synthesis tool များသည် အရေးကြီးကြောင်း ပြသသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Custom RTP media parsing</li>
-            <li>Integer overflow</li>
-            <li>Heap corruption</li>
-            <li>Remote code execution via video stream</li>
+            <li>LLM-assisted cryptanalysis</li>
+            <li>Implementation flaws in legacy protocols</li>
+            <li>Defensive auditability</li>
+            <li>Dual-use research policy</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://mrbruh.com/zoom/">မူရင်းဆောင်းပါး ↗</a>
+          <a href="https://web.eecs.umich.edu/~paulgrub/essay.html">မူရင်းစာသား ↗</a>
         </div>
       </div>
     </article>
@@ -127,21 +127,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">04</span>
       <div>
-        <h2 class="story-title">NeDO — cloth simulation အတွက် neural preconditioner</h2>
-        <span class="src">zhoujingyu.com</span>
+        <h2 class="story-title">Saari ၏ four-body conjecture — ၅၆ နှစ်အကြာ computer-assisted verification</h2>
+        <span class="src">saariproject.web.illinois.edu</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Neural Deformable Optimizer (NeDO) သည် cloth နှင့် soft-body finite element method (FEM) simulation များတွင် conjugate gradient အဆင့်များကို neural preconditioner ဖြင့် အစားထိုးပြီး sparse linear system solver ကို အရှိန်မြှင့်သည်။</p>
+          <p>သုတေသီများက Donald Saari ၏ ၁၉၇၀ conjecture ကို interval-arithmetic ဖြင့် စစ်ဆေးထားသော computer-assisted proof ဖြင့် အတည်ပြုကြောင်း ကြေညာသည်။ Constant moment of inertia ဖြေရှင်းချက်များသည် rigid rotation ဖြစ်ရမည်ဟု ဆိုသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Learned iterative sparse solver</li>
-            <li>Neural preconditioner</li>
-            <li>Finite element method (FEM) simulation</li>
-            <li>Cloth and soft-body dynamics</li>
+            <li>Four-body gravitational problem</li>
+            <li>Interval arithmetic verification</li>
+            <li>Constant moment of inertia solutions</li>
+            <li>Rigid rotation result</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://zhoujingyu.com/nedo/">မူရင်းစာမျက်နှာ ↗</a>
+          <a href="https://saariproject.web.illinois.edu/">မူရင်းစာမျက်နှာ ↗</a>
         </div>
       </div>
     </article>
@@ -149,21 +149,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">05</span>
       <div>
-        <h2 class="story-title">Cohere Transcribe 2 — open-weight speech-to-text architecture</h2>
-        <span class="src">cohere.com</span>
+        <h2 class="story-title">Niantic Spatial — Vega foundation model</h2>
+        <span class="src">nianticspatial.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Cohere သည် Transcribe 2 ၏ open weight များကို ထုတ်ပြန်ထားသည်။ Conformer-based acoustic encoder၊ low-latency streaming inference kernel နှင့် consumer GPU VRAM ကန့်သတ်ချက်အတွက် quantization optimization တို့ကို ဖော်ပြသည်။</p>
+          <p>Niantic သည် real-time 3D coordinate frame regression၊ dense point cloud reconstruction နှင့် edge hardware ပေါ်ရှိ 6-DoF visual relocalization အတွက် ဒီဇိုင်းထုတ်ထားသော multimodal foundation model ကြီး Vega ကို ထုတ်ပြန်ထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Conformer-based acoustic encoder</li>
-            <li>Low-latency streaming inference</li>
-            <li>Quantization for consumer GPUs</li>
-            <li>Open-weight release</li>
+            <li>3D coordinate frame regression</li>
+            <li>Dense point cloud reconstruction</li>
+            <li>6-DoF visual relocalization</li>
+            <li>Edge hardware deployment</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://cohere.com/blog/transcribe-2">မူရင်းဘလော့ဂ် ↗</a>
+          <a href="https://www.nianticspatial.com/blog/vega">မူရင်းဘလော့ဂ် ↗</a>
         </div>
       </div>
     </article>
@@ -171,21 +171,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">06</span>
       <div>
-        <h2 class="story-title">Resolution of singularities — Lean 4 formalization တိုးတက်မှု</h2>
-        <span class="src">math.ias.edu</span>
+        <h2 class="story-title">Donald Knuth — Claude နှင့် သင်္ချာ ရှာဖွေမှု</h2>
+        <span class="src">lesswrong.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Characteristic zero တွင် resolution of singularities ကို machine-verify ပြုလုပ်သော community နှင့် IAS ၏ ကြိုးပမ်းမှုကို ဖော်ပြသည်။ Dependency graph ပြီးစီးမှုနှင့် tactic automation ကို အကဲဖြတ်ထားသည်။</p>
+          <p>Donald Knuth ၏ The Art of Computer Programming နှင့် ဆက်စပ်သော လေ့လာချက်တွင် transformer-assisted ရှာဖွေမှုကို ဆွေးနွေးထားသည်။ Combinatorics edge case အချို့နှင့် formal verification နှင့်ဆက်စပ်ပုံကို မှတ်တမ်းတင်ထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Lean 4 formalization</li>
-            <li>Dependency graph completion</li>
-            <li>Tactic automation</li>
-            <li>Characteristic zero</li>
+            <li>Transformer-assisted exploration</li>
+            <li>Combinatorics edge cases</li>
+            <li>Formal verification interplay</li>
+            <li>The Art of Computer Programming</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">မူရင်းစာမျက်နှာ ↗</a>
+          <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">မူရင်းပို့စ် ↗</a>
         </div>
       </div>
     </article>
@@ -193,21 +193,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">07</span>
       <div>
-        <h2 class="story-title">MT7601U driver — DMA buffer နှင့် monitor mode injection</h2>
-        <span class="src">github.com/matu6968</span>
+        <h2 class="story-title">OpenRouter State of AI 2026 — inference infrastructure နှင့် tokenomics</h2>
+        <span class="src">openrouter.ai</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>MediaTek MT7601U အတွက် open-source firmware ၏ follow-up ဖြစ်သည်။ Register-level DMA buffer management နှင့် raw 802.11 monitor mode injection တည်ငြိမ်မှုကို ဖော်ပြသည်။</p>
+          <p>OpenRouter သည် agent-driven routing token ဘီလီယံများအပေါ် architectural အမြင်များကို ထုတ်ပြန်ထားသည်။ Open-weight reasoning model များ၏ အရေးပါသော အချိန်ကာလနှင့် speculative decoding cluster ၏ economics ကို ဖော်ပြသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Register-level DMA buffer management</li>
-            <li>Raw 802.11 monitor mode</li>
-            <li>Frame injection stability</li>
-            <li>Clean-room firmware</li>
+            <li>Agent-driven token routing</li>
+            <li>Open-weight reasoning models</li>
+            <li>Speculative decoding economics</li>
+            <li>Inference cluster tokenomics</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://github.com/matu6968/open-mt7601u-fw">မူရင်း repository ↗</a>
+          <a href="https://openrouter.ai/state-of-ai/2026">မူရင်းအစီရင်ခံစာ ↗</a>
         </div>
       </div>
     </article>
@@ -215,21 +215,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">08</span>
       <div>
-        <h2 class="story-title">ML-KEM-768 ဖြင့် TLS termination proxy များ အမြန်ပြောင်းလဲခြင်း</h2>
-        <span class="src">anthropic.com</span>
+        <h2 class="story-title">Google Nano Banana 3 — masked spatial cross-attention ဖြင့် localized editing</h2>
+        <span class="src">blog.google</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>NSA နှင့် frontier lab များ၏ ထုတ်ပြန်ချက်များအပေါ် enterprise နှင့် infrastructure engineering တုံ့ပြန်မှုကို ခွဲခြမ်းထားသည်။ High-throughput TLS termination proxy များတွင် ML-KEM-768 (Kyber) ကို deploy လုပ်သည့် practical benchmark များကို အာရုံစိုက်ထားသည်။</p>
+          <p>Nano Banana 3 ၏ architecture ကို ဖော်ပြထားသည်။ Masked spatial cross-attention layer များဖြင့် background pixel များတွင် latent drift မရှိဘဲ zero-shot localized object manipulation ကို ပြုလုပ်နိုင်သည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>ML-KEM-768 (Kyber)</li>
-            <li>TLS termination proxies</li>
-            <li>Deployment benchmarks</li>
-            <li>Post-quantum migration engineering</li>
+            <li>Masked spatial cross-attention</li>
+            <li>Zero-shot localized editing</li>
+            <li>Latent drift prevention</li>
+            <li>Object manipulation</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.anthropic.com/news/joint-statement-cryptography">မူရင်းထုတ်ပြန်ချက် ↗</a>
+          <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">မူရင်းဘလော့ဂ် ↗</a>
         </div>
       </div>
     </article>
