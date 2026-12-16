@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၁၅။">
-<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၁၅</title>
+<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၁၆။">
+<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၁၆</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,8 +52,8 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
 
 <main class="wrap">
   <section class="feed-head">
-    <span class="eyebrow">အင်္ဂါနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၁၅</span>
-    <div class="date-en">Tuesday, December 15, 2026</div>
+    <span class="eyebrow">ဗုဒ္ဓဟူးနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၁၆</span>
+    <div class="date-en">Wednesday, December 16, 2026</div>
     <h1>ယနေ့ထိပ်တန်းဆောင်းပါးများ</h1>
   </section>
 
@@ -61,17 +61,149 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">01</span>
       <div>
-        <h2 class="story-title">KeyTremor — MacBook motion sensor မှ keystroke ပြန်ဖော်ခြင်း</h2>
+        <h2 class="story-title">iOS sandbox escape zero-day "hotd0g" — container metadata overwrite</h2>
+        <span class="src">github.com/lostfnm</span>
+        <div class="body">
+          <span class="label">အကျဉ်းချုပ်</span>
+          <p>Security researcher lostfnm က iOS app sandbox နယ်နိမိတ်များကို ရည်ရွယ်သော "hotd0g" zero-day exploit ကို ထုတ်ပြန်ထားသည်။ Container metadata serialization တွင် မစစ်ဆေးထားသော path traversal ရှိပြီး application အချင်းချင်း file ဖတ်ခြင်းနှင့် IPC token ထုတ်ယူခြင်းကို ဖြစ်စေနိုင်ကြောင်း ဖော်ပြသည်။</p>
+          <span class="label">နည်းပညာ အချက်များ</span>
+          <ul class="specs">
+            <li>iOS app sandbox escape</li>
+            <li>Unvalidated path traversal in container metadata</li>
+            <li>Cross-application file read</li>
+            <li>IPC token exfiltration</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a href="https://github.com/lostfnm/hotd0g">မူရင်း repository ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <span class="rank">02</span>
+      <div>
+        <h2 class="story-title">Smart TV firmware — Rtings calibration pattern ကို ရှာဖွေပြီး ပြသမှုပြောင်းခြင်း</h2>
+        <span class="src">youtube.com</span>
+        <div class="body">
+          <span class="label">အကျဉ်းချုပ်</span>
+          <p>Commercial smart TV display firmware ကို reverse engineering ပြုလုပ်ထားသည်။ Rtings calibration benchmark နှင့် ကိုက်ညီသော vendor-coded string ကို ရှာဖွေပြီး စမ်းသပ်နေချိန်တွင် backlight modulation curve၊ color lookup table နှင့် thermal throttle governor တို့ကို ပြောင်းလဲကြောင်း ဖော်ပြသည်။</p>
+          <span class="label">နည်းပညာ အချက်များ</span>
+          <ul class="specs">
+            <li>Vendor-coded test pattern detection</li>
+            <li>Backlight modulation curve alteration</li>
+            <li>Color lookup table modification</li>
+            <li>Thermal throttle governor behavior</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">မူရင်းဗီဒီယို ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <span class="rank">03</span>
+      <div>
+        <h2 class="story-title">OpenPilot 1.0 — vision-to-control end-to-end neural architecture</h2>
+        <span class="src">blog.comma.ai</span>
+        <div class="body">
+          <span class="label">အကျဉ်းချုပ်</span>
+          <p>Comma.ai က OpenPilot 1.0 ကို ထုတ်ပြန်ထားသည်။ Heuristic planning pipeline များကို ခွဲထားသော အစား vision neural network တစ်ခုတည်းက steering torque နှင့် longitudinal acceleration ကို ထိန်းချုပ်ပြီး CAN bus ရှိ ကားမျိုးစုံတွင် အသုံးပြုနိုင်ကြောင်း ဖော်ပြသည်။</p>
+          <span class="label">နည်းပညာ အချက်များ</span>
+          <ul class="specs">
+            <li>Single end-to-end vision network</li>
+            <li>Steering torque control</li>
+            <li>Longitudinal acceleration control</li>
+            <li>CAN bus vehicle integration</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a href="https://blog.comma.ai/openpilot1.0/">မူရင်းဘလော့ဂ် ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <span class="rank">04</span>
+      <div>
+        <h2 class="story-title">Gemini Decision 2 — calibrated log-probability scoring architecture</h2>
+        <span class="src">blog.google</span>
+        <div class="body">
+          <span class="label">အကျဉ်းချုပ်</span>
+          <p>Google က Gemini Decision 2 ကို ထုတ်ပြန်ထားသည်။ Text၊ frame၊ audio နှင့် PDF token များအပေါ် System One decision scoring အတွက် optimize လုပ်ထားပြီး autoregressive token generation အစား မြန်ဆန်သော verification loop အတွက် calibrated log-probability ကို ထုတ်ပေးသည်ဟု ဆိုသည်။</p>
+          <span class="label">နည်းပညာ အချက်များ</span>
+          <ul class="specs">
+            <li>Direct probability scoring</li>
+            <li>Multimodal inputs (text, frames, audio, PDF)</li>
+            <li>Calibrated log-probability output</li>
+            <li>Fast verification loops</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">မူရင်းကြေညာချက် ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <span class="rank">05</span>
+      <div>
+        <h2 class="story-title">Voyage AI "ilogs" — LLM ဖြင့် lossless compression (arithmetic coding)</h2>
+        <span class="src">blog.voyageai.com</span>
+        <div class="body">
+          <span class="label">အကျဉ်းချုပ်</span>
+          <p>Voyage AI က "ilogs" ကို ထုတ်ပြန်ထားသည်။ Small language model ၏ context prediction ကို SIMD ဖြင့် optimize လုပ်ထားသော arithmetic entropy coding နှင့် ပေါင်းစပ်ထားပြီး latency နိမ့်သော်လည်း compression ratio ပိုကောင်းကြောင်း ဖော်ပြသည်။</p>
+          <span class="label">နည်းပညာ အချက်များ</span>
+          <ul class="specs">
+            <li>Small language model context prediction</li>
+            <li>SIMD arithmetic entropy coding</li>
+            <li>Lossless text compression</li>
+            <li>Lower latency than prior approaches</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">မူရင်းဘလော့ဂ် ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <span class="rank">06</span>
+      <div>
+        <h2 class="story-title">AI offensive toolchain — legacy tech debt ကို ပစ်မှတ်ထားသော exploit synthesis</h2>
+        <span class="src">krebsonsecurity.com</span>
+        <div class="body">
+          <span class="label">အကျဉ်းချုပ်</span>
+          <p>Krebs on Security က autonomous AI offensive toolchain များသည် enterprise tech debt ကို ပစ်မှတ်ထားကြောင်း အစီရင်ခံထားသည်။ ပြင်ဆင်ထားခြင်းမရှိသော internal network interface နှင့် misconfigure ဖြစ်နေသော legacy protocol များအပေါ် dynamic exploit chain များကို synthesize လုပ်ကြောင်း ဖော်ပြသည်။</p>
+          <span class="label">နည်းပညာ အချက်များ</span>
+          <ul class="specs">
+            <li>Autonomous AI offensive toolchains</li>
+            <li>Dynamic exploit chain synthesis</li>
+            <li>Unpatched internal network interfaces</li>
+            <li>Misconfigured legacy protocols</li>
+          </ul>
+        </div>
+        <div class="links">
+          <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">မူရင်းဆောင်းပါး ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <span class="rank">07</span>
+      <div>
+        <h2 class="story-title">KeyTremor — MacBook MEMS accelerometer keystroke reconstruction (ဆက်လက်ဆောင်းပါး)</h2>
         <span class="src">github.com/ds-kimi</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Apple Silicon MacBook တွင်ပါသော motion sensor များကို အသုံးပြု၍ acoustic/vibrational side-channel တိုက်ခိုက်မှုကို သရုပ်ပြထားသည်။ IOKit မှတစ်ဆင့် MEMS accelerometer တန်ဖိုးများကို sample ယူပြီး keystroke များကို decode လုပ်ကာ user credential များကို ယုံကြည်ရသော အဆင့်ဖြင့် ပြန်ရယူနိုင်ကြောင်း ဖော်ပြသည်။</p>
+          <p>Apple Silicon MacBook ပေါ်ရှိ KeyTremor vulnerability ၏ ဆက်လက်ခွဲခြမ်းချက် ဖြစ်သည်။ CoreMotion high-frequency polling ၏ hardware filtering ကန့်သတ်ချက်များနှင့် vibrational acoustic timing extraction ကို ကာကွယ်ရန် software mitigation strategy များကို ဖော်ပြသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>MEMS accelerometer sampling via IOKit</li>
-            <li>Vibrational side-channel analysis</li>
-            <li>Keystroke decoding</li>
-            <li>Apple Silicon motion sensors</li>
+            <li>CoreMotion high-frequency polling limits</li>
+            <li>Hardware filtering analysis</li>
+            <li>Vibrational acoustic timing extraction</li>
+            <li>Software mitigation strategies</li>
           </ul>
         </div>
         <div class="links">
@@ -81,155 +213,23 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     </article>
 
     <article class="story">
-      <span class="rank">02</span>
+      <span class="rank">08</span>
       <div>
-        <h2 class="story-title">OpenAI Skydive — macOS native operator runtime</h2>
+        <h2 class="story-title">OpenAI Skydive — local OS automation protocol (ဆက်လက်ဆောင်းပါး)</h2>
         <span class="src">openai.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>OpenAI က macOS အတွက် Skydive ကို ထုတ်ပြန်ထားသည်။ Local screen capture tokenization၊ UI frame buffer များပေါ်ရှိ sparse cross-attention နှင့် cloud relay latency မရှိသော sandboxed OS automation execution graph တို့ကို အသုံးပြုသည်ဟု ဆိုသည်။</p>
+          <p>macOS Skydive runtime ၏ engineering ဆက်လက်ခွဲခြမ်းချက် ဖြစ်သည်။ Sparse UI attention mask၊ local accessibility tree parsing စွမ်းဆောင်ရည်နှင့် low-latency sandboxed execution graph တို့ကို အကဲဖြတ်ထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Local screen capture tokenization</li>
-            <li>Sparse cross-attention over UI frames</li>
-            <li>Sandboxed OS automation graphs</li>
-            <li>On-device execution without cloud relay</li>
+            <li>Sparse UI attention masks</li>
+            <li>Local accessibility tree parsing</li>
+            <li>Low-latency sandboxed execution graphs</li>
+            <li>Local OS automation protocol</li>
           </ul>
         </div>
         <div class="links">
           <a href="https://openai.com/index/meet-skydive/">မူရင်းကြေညာချက် ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <span class="rank">03</span>
-      <div>
-        <h2 class="story-title">DeepSeek-v4.1-Flash 1214 checkpoint — computer use နှင့် long-context</h2>
-        <span class="src">api-docs.deepseek.com</span>
-        <div class="body">
-          <span class="label">အကျဉ်းချုပ်</span>
-          <p>DeepSeek-v4.1-Flash ၏ 1214 checkpoint ကို ထုတ်ပြန်ထားသည်။ Multi-head latent attention (MLA) optimization နှင့် native tool-use token routing ပါဝင်ပြီး deterministic computer-use loop များနှင့် ရှုပ်ထွေးသော code synthesis အတွက် ချိန်ညှိထားသည်ဟု ဆိုသည်။</p>
-          <span class="label">နည်းပညာ အချက်များ</span>
-          <ul class="specs">
-            <li>Multi-head latent attention optimization</li>
-            <li>Native tool-use token routing</li>
-            <li>Deterministic computer-use loops</li>
-            <li>Complex code synthesis</li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://api-docs.deepseek.com/zh-cn/updates/">မူရင်း update မှတ်တမ်း ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <span class="rank">04</span>
-      <div>
-        <h2 class="story-title">GPT-6.3 Astra — 3D mesh နှင့် video latent generation</h2>
-        <span class="src">simonwillison.net</span>
-        <div class="body">
-          <span class="label">အကျဉ်းချုပ်</span>
-          <p>Simon Willison က GPT-6.3 Astra ၏ dual latent space ကို အကဲဖြတ်ထားသည်။ Rigged 3D mesh (USDZ/GLTF) ကို mathematical generation ဖြင့် တိုက်ရိုက်ထုတ်ခြင်းနှင့် multimodal prompt token များမှ video manifold ကို ဆက်တိုက် synthesis လုပ်ခြင်းကို ဖော်ပြသည်။</p>
-          <span class="label">နည်းပညာ အချက်များ</span>
-          <ul class="specs">
-            <li>Dual latent space</li>
-            <li>Rigged 3D mesh generation (USDZ/GLTF)</li>
-            <li>Continuous video manifold synthesis</li>
-            <li>Multimodal prompt tokens</li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">မူရင်းဆောင်းပါး ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <span class="rank">05</span>
-      <div>
-        <h2 class="story-title">ပြင်သစ် ဘဏ္ဍာရေးဝန်ကြီးဌာန Trésor ကို Microsoft zero-day ဖြင့် ဝင်ရောက်ခံရခြင်း</h2>
-        <span class="src">presse.economie.gouv.fr</span>
-        <div class="body">
-          <span class="label">အကျဉ်းချုပ်</span>
-          <p>Direction Générale du Trésor က ပြင်ဆင်ရန်မရသေးသော Microsoft application အားနည်းချက်ကို အသုံးချ၍ အတွင်းပိုင်း ဘဏ္ဍာရေး communication စနစ်များ ဝင်ရောက်ခံရကြောင်း အတည်ပြုထားသည်။ Perimeter auth bypass နှင့် lateral movement ကို ဖော်ပြသည်။</p>
-          <span class="label">နည်းပညာ အချက်များ</span>
-          <ul class="specs">
-            <li>Unpatched Microsoft application vulnerability</li>
-            <li>Perimeter authentication bypass</li>
-            <li>Lateral movement</li>
-            <li>Active compromise confirmed by agency</li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">မူရင်းထုတ်ပြန်ချက် ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <span class="rank">06</span>
-      <div>
-        <h2 class="story-title">Haiku OS — virtual memory, network stack နှင့် driver အပ်ဒိတ် အစီရင်ခံစာ</h2>
-        <span class="src">haiku-os.org</span>
-        <div class="body">
-          <span class="label">အကျဉ်းချုပ်</span>
-          <p>နိုဝင်ဘာ/ဒီဇင်ဘာ ၂၀၂၆ engineering အစီရင်ခံစာတွင် kernel virtual memory page fault ကိုင်တွယ်ပုံ၊ network stack ၏ SMP locking optimization နှင့် PCIe NVMe controller အသစ်များအတွက် modular driver ပြန်ရေးမှုတို့ကို ဖော်ပြထားသည်။</p>
-          <span class="label">နည်းပညာ အချက်များ</span>
-          <ul class="specs">
-            <li>Kernel virtual memory page fault handling</li>
-            <li>Network stack SMP locking</li>
-            <li>Modular driver rewrites</li>
-            <li>PCIe NVMe controller support</li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026">မူရင်းအစီရင်ခံစာ ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <span class="rank">07</span>
-      <div>
-        <h2 class="story-title">Dropbear SSH scalar multiplication timing — CVE-2026-146431 (ဆက်လက်ဆောင်းပါး)</h2>
-        <span class="src">nvd.nist.gov</span>
-        <div class="body">
-          <span class="label">အကျဉ်းချုပ်</span>
-          <p>Dropbear SSH ၏ Montgomery ladder တွင် timing တိုက်ခိုက်မှုအပေါ် ဆက်လက်ခွဲခြမ်းချက်ဖြစ်သည်။ ECDSA signature verification အတွင်း microarchitectural cache-timing leak ကို ကာကွယ်ရန် countermeasure များကို အကဲဖြတ်ထားသည်။</p>
-          <span class="label">နည်းပညာ အချက်များ</span>
-          <ul class="specs">
-            <li>Montgomery ladder timing</li>
-            <li>Cache-timing leakage</li>
-            <li>ECDSA signature verification</li>
-            <li>Countermeasure evaluation</li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-146431">မူရင်း NVD record ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <span class="rank">08</span>
-      <div>
-        <h2 class="story-title">Gravity Linux — Apple M4 AGX driver စစ်ဆေးခြင်း (ဆက်လက်ဆောင်းပါး)</h2>
-        <span class="src">gravitylinux.org</span>
-        <div class="body">
-          <span class="label">အကျဉ်းချုပ်</span>
-          <p>Gravity Linux M4 release ၏ ဆက်လက်ခွဲခြမ်းချက်ဖြစ်သည်။ Microcode interface binding၊ unified memory အတွက် MMU page table translation နှင့် AGX graphics core ပေါ်ရှိ Vulkan 1.4 conformant pipeline စစ်ဆေးမှုတို့ကို ဖော်ပြသည်။</p>
-          <span class="label">နည်းပညာ အချက်များ</span>
-          <ul class="specs">
-            <li>Microcode interface bindings</li>
-            <li>MMU page table translation for unified memory</li>
-            <li>AGX graphics core</li>
-            <li>Vulkan 1.4 conformant pipeline validation</li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://gravitylinux.org/blog/m4-release/">မူရင်းဘလော့ဂ် ↗</a>
         </div>
       </div>
     </article>
