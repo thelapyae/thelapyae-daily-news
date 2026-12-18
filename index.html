@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၁၇။">
-<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၁၇</title>
+<meta name="description" content="Hacker News ထိပ်တန်းသတင်းများကို မြန်မာဘာသာဖြင့် ဖတ်ရှုရန်။ ၂၀၂၆ ဒီဇင်ဘာ ၁၈။">
+<title>Hacker News ကို မြန်မာလို — ၂၀၂၆ ဒီဇင်ဘာ ၁၈</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,8 +52,8 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
 
 <main class="wrap">
   <section class="feed-head">
-    <span class="eyebrow">ကြာသပတေးနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၁၇</span>
-    <div class="date-en">Thursday, December 17, 2026</div>
+    <span class="eyebrow">သောကြာနေ့၊ ၂၀၂၆ ဒီဇင်ဘာ ၁၈</span>
+    <div class="date-en">Friday, December 18, 2026</div>
     <h1>ယနေ့ထိပ်တန်းဆောင်းပါးများ</h1>
   </section>
 
@@ -61,21 +61,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">01</span>
       <div>
-        <h2 class="story-title">Linux kernel local privilege escalation — v4.20 နောက်ပိုင်း kernel အားလုံး</h2>
-        <span class="src">seclists.org</span>
+        <h2 class="story-title">Mistral 5 Nano နှင့် Flash — edge အတွက် open-weight architecture</h2>
+        <span class="src">mistral.ai</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>oss-security တွင် ထုတ်ပြန်ထားသော high-severity local privilege escalation အားနည်းချက်ဖြစ်သည်။ Core kernel subsystem များရှိ reference counting အမှားနှင့် state desynchronization ကြောင့် v4.20 နောက်ပိုင်း Linux kernel release အားလုံးကို သက်ရောက်ပြီး အခွင့်အာဏာမရှိသော local user တစ်ဦးက root အခွင့်အရေးရနိုင်ကြောင်း ဖော်ပြသည်။</p>
+          <p>Mistral က on-device နှင့် low-latency inference အတွက် optimize လုပ်ထားသော Mistral 5 Nano နှင့် Flash ကို open-weight architecture အဖြစ် ထုတ်ပြန်ထားသည်။ Hybrid sparse attention နှင့် edge deployment အတွက် int4 quantization ကို ထောက်ပံ့သည်ဟု ဆိုသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Reference counting error</li>
-            <li>Kernel state desynchronization</li>
-            <li>Affects Linux v4.20 and later</li>
-            <li>Unprivileged local root escalation</li>
+            <li>Open-weight compact models</li>
+            <li>Hybrid sparse attention</li>
+            <li>Aggressive int4 quantization</li>
+            <li>On-device low-latency inference</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://seclists.org/oss-sec/2026/q4/1214">မူရင်း oss-sec ပို့စ် ↗</a>
+          <a href="https://mistral.ai/news/mistral-5/">မူရင်းကြေညာချက် ↗</a>
         </div>
       </div>
     </article>
@@ -83,21 +83,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">02</span>
       <div>
-        <h2 class="story-title">CVE-2026-86990 — iOS CMCapture camera permission bypass</h2>
-        <span class="src">dbg.re</span>
+        <h2 class="story-title">CVE-2026-127227 — Keycloak authentication bypass နှင့် account takeover</h2>
+        <span class="src">nvd.nist.gov</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>CVE-2026-86990 တွင် အခွင့်အာဏာမရှိသော iOS application တစ်ခုက TCC sandbox ကန့်သတ်ချက်များကို ကျော်ဖြတ်ပြီး ရိုက်ကူးခွင့်ကို "Don't Allow" ရွေးထားသည့်တိုင် camera stream ကို ရယူနိုင်ကြောင်း ဖော်ပြသည်။ Fig/CMCapture daemon ရှိ IPC validation အားနည်းချက်ကို အသုံးပြုထားသည်။</p>
+          <p>Keycloak တွင် critical vulnerability CVE-2026-127227 ကို ထုတ်ဖော်ထားသည်။ OpenID Connect နှင့် SAML identity brokering workflow များရှိ state validation အားနည်းချက်ကြောင့် မခွင့်ပြုဘဲ authentication ကျော်ဖြတ်ပြီး account အပြည့်အဝ ထိန်းချုပ်နိုင်ကြောင်း ဖော်ပြသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>TCC sandbox bypass</li>
-            <li>Camera stream access without consent</li>
-            <li>IPC validation flaw in Fig/CMCapture daemon</li>
-            <li>CVE-2026-86990</li>
+            <li>CVE-2026-127227</li>
+            <li>OpenID Connect state validation flaw</li>
+            <li>SAML identity brokering flaw</li>
+            <li>Full account takeover</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">မူရင်းဆောင်းပါး ↗</a>
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227">မူရင်း NVD record ↗</a>
         </div>
       </div>
     </article>
@@ -105,21 +105,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">03</span>
       <div>
-        <h2 class="story-title">PgBouncer 1.26.2 — CVE ၁၀ ခု ပြင်ဆင်ချက်နှင့် MD5 auth bypass</h2>
-        <span class="src">pgbouncer.org</span>
+        <h2 class="story-title">"1Leak" — 1Password autofill မှ identity နှင့် card metadata ယိုဖိတ်ခြင်း</h2>
+        <span class="src">terra.security</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>PgBouncer 1.26.2 တွင် လုံခြုံရေးအားနည်းချက် ၁၀ ခုကို ပြင်ဆင်ထားသည်။ အထင်ရှားဆုံးမှာ password token "MD5" ဖြင့် authentication ဖြစ်နိုင်သော အခြေအနေ ဖြစ်ပြီး hash parser state transition မမှန်ကန်ခြင်းကြောင့် ဖြစ်ကြောင်း ဖော်ပြသည်။</p>
+          <p>1Password ၏ browser autofill ယန္တရားရှိ "1Leak" အားနည်းချက်ကို လေ့လာတင်ပြထားသည်။ Untrusted iframe နှင့် synthetic form field များကြောင့် cross-origin DOM ကို အလွဲသုံးစားလုပ်နိုင်ပြီး အမည်၊ အီးမေးလ်နှင့် ကတ်နံပါတ်အပိုင်းအစများ ထွက်ပေါက်နိုင်ကြောင်း ဖော်ပြသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Version 1.26.2 security release</li>
-            <li>Ten CVEs addressed</li>
-            <li>MD5 literal token authentication bypass</li>
-            <li>Improper hash parser state transitions</li>
+            <li>Cross-origin DOM exploitation</li>
+            <li>Untrusted iframe abuse</li>
+            <li>Synthetic form field triggers</li>
+            <li>Partial payment card number exposure</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">မူရင်း changelog ↗</a>
+          <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">မူရင်းဘလော့ဂ် ↗</a>
         </div>
       </div>
     </article>
@@ -127,21 +127,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">04</span>
       <div>
-        <h2 class="story-title">Gemini Live 1 နှင့် Gemini Live Duplex 1 — full-duplex multimodal architecture</h2>
-        <span class="src">blog.google</span>
+        <h2 class="story-title">Magnolia — ACME ဖြင့် အခမဲ့ post-quantum public CA (ဥရောပ)</h2>
+        <span class="src">blog.magnolia-ca.eu</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Google က Gemini Live 1 နှင့် Gemini Live Duplex 1 ကို ထုတ်ပြန်ထားသည်။ Sub-100ms bidirectional audio/video streaming၊ native turn-taking interrupt နှင့် ASR/TTS pipeline အလယ်အလတ်မရှိဘဲ zero-shot voice synthesis tokenization တို့ကို ပါဝင်သည်ဟု ဆိုသည်။</p>
+          <p>Geomys က ဥရောပတွင် အခြေစိုက်သော ပထမဆုံး အခမဲ့ public Certificate Authority ဖြစ်သည့် Magnolia ကို ကြေညာထားသည်။ RFC 8555 ACME protocol ဖြင့် ML-DSA / SLH-DSA hybrid chain ပါဝင်သော post-quantum TLS certificate များကို အလိုအလျောက် ထုတ်ပေးသည်ဟု ဆိုသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Sub-100ms bidirectional streaming</li>
-            <li>Native turn-taking interrupts</li>
-            <li>Zero-shot voice synthesis tokenization</li>
-            <li>No intermediate ASR or TTS pipeline</li>
+            <li>Post-quantum TLS certificates</li>
+            <li>ML-DSA / SLH-DSA hybrid chains</li>
+            <li>RFC 8555 ACME automation</li>
+            <li>Free public CA</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">မူရင်းကြေညာချက် ↗</a>
+          <a href="https://blog.magnolia-ca.eu/hello/">မူရင်းကြေညာချက် ↗</a>
         </div>
       </div>
     </article>
@@ -149,21 +149,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">05</span>
       <div>
-        <h2 class="story-title">Redis development infrastructure breach — customer backup data ထွက်ပေါက်</h2>
-        <span class="src">redis.io</span>
+        <h2 class="story-title">OpenCode — Electron အစား Rune native UI engine သို့ ပြောင်းလဲခြင်း</h2>
+        <span class="src">opencode.ai</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Redis က development orchestration infrastructure သို့ ခွင့်ပြုချက်မရှိဘဲ ဝင်ရောက်ခံရကြောင်း security advisory ထုတ်ပြန်ထားသည်။ Customer database ၂၆ ခုမှ backup data 8.4 MB ထွက်ပေါက်ခဲ့ကြောင်း ဖော်ပြပြီး CI/CD pipeline access isolation ၏ အန္တရာယ်ကို မီးမောင်းထိုးပြသည်။</p>
+          <p>OpenCode သည် desktop နှင့် web runtime များကို Electron မှ Rune native framework သို့ ပြောင်းလဲထားသည်။ Chromium runtime ၏ ဝန်ထုပ်ဝန်ပိုးကို ဖယ်ရှားခြင်းဖြင့် memory overhead ကို သိသိသာသာ လျှော့ချပြီး input တုံ့ပြန်မှုကို millisecond အောက်သို့ ရောက်စေသည်ဟု ဆိုသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Unauthorized development infrastructure access</li>
-            <li>8.4 MB backup data exfiltrated</li>
-            <li>26 customer databases affected</li>
-            <li>CI/CD pipeline access isolation</li>
+            <li>Electron to Rune native framework</li>
+            <li>Chromium runtime removal</li>
+            <li>Reduced memory overhead</li>
+            <li>Sub-millisecond input response</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://redis.io/blog/security-incident-redis-development-systems-122026/">မူရင်း security advisory ↗</a>
+          <a href="https://opencode.ai/changelog/v2.6.0">မူရင်း changelog ↗</a>
         </div>
       </div>
     </article>
@@ -171,21 +171,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">06</span>
       <div>
-        <h2 class="story-title">Anna's Archive — mirror synchronization နှင့် distributed metadata redundancy</h2>
-        <span class="src">annas-archive.gl</span>
+        <h2 class="story-title">Mathocalypse Tracker — 2026 machine proof အောင်မြင်မှုများ ခြေရာခံခြင်း</h2>
+        <span class="src">defensesindepth.bio</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Anna's Archive ၏ infrastructure လည်ပတ်မှု၊ global mirror synchronization နှင့် IPFS/BitTorrent ဖြင့် distributed metadata pinning ကို ခွဲခြမ်းထားသည်။ Centralized domain နှင့် registrar ဖြတ်တောက်မှုအောက်တွင် architectural resilience ကိုလည်း ဖော်ပြသည်။</p>
+          <p>Mathocalypse Tracker သည် ရှေးဟောင်း open mathematical conjecture ၁၀၀ ကို Lean 4 နှင့် Isabelle ကဲ့သို့ interactive theorem prover များနှင့် neural automated reasoning system များဖြင့် formal verification နှင့် machine-assisted ဖြေရှင်းမှုကို စံချိန်တင်ထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Global mirror synchronization</li>
-            <li>IPFS and BitTorrent metadata pinning</li>
-            <li>Distributed archival redundancy</li>
-            <li>Resilience under domain disruption</li>
+            <li>100 historical open conjectures</li>
+            <li>Lean 4 and Isabelle theorem provers</li>
+            <li>Neural automated reasoning systems</li>
+            <li>Machine-assisted resolution benchmarking</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://annas-archive.gl/">မူရင်းစာမျက်နှာ ↗</a>
+          <a href="https://defensesindepth.bio/mathocalypse-tracker/">မူရင်း tracker ↗</a>
         </div>
       </div>
     </article>
@@ -193,21 +193,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">07</span>
       <div>
-        <h2 class="story-title">Smart TV display firmware — benchmark runtime hook ခွဲခြမ်းချက် (ဆက်လက်ဆောင်းပါး)</h2>
-        <span class="src">youtube.com</span>
+        <h2 class="story-title">Anthropic Claude Conjectures — algorithmic biological hypothesis catalog</h2>
+        <span class="src">anthropic.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>Display firmware reverse engineering ၏ ဆက်လက်ခွဲခြမ်းချက် ဖြစ်သည်။ Rtings calibration test suite ကို runtime hook ဖြင့် ဖမ်းယူခြင်းနှင့် automated display measurement ကို ရှောင်ရှားရန် firmware-level patch စစ်ဆေးမှုကို ဖော်ပြသည်။</p>
+          <p>Anthropic က Claude Conjectures ကို ထုတ်ပြန်ထားသည်။ ၎င်းသည် တွက်ချက်ဖြင့် ပေါ်ပေါက်လာသော ဇီဝဗေဒ hypothesis နှင့် molecular mechanism model များ၏ algorithmic repository ဖြစ်ပြီး laboratory စမ်းသပ်အတည်ပြုမှုအတွက် ရည်ရွယ်ချက်ရှိ ရန်ပုံငွေ grant များနှင့် တွဲဖက်ထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>Runtime hook interception</li>
-            <li>Calibration test suite detection</li>
-            <li>Firmware-level patch verification</li>
-            <li>Automated measurement evasion</li>
+            <li>Computationally synthesized hypotheses</li>
+            <li>Molecular mechanism models</li>
+            <li>Algorithmic repository</li>
+            <li>Targeted laboratory validation grants</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">မူရင်းဗီဒီယို ↗</a>
+          <a href="https://www.anthropic.com/conjectures">မူရင်းစာမျက်နှာ ↗</a>
         </div>
       </div>
     </article>
@@ -215,21 +215,21 @@ h1{font-size:30px;font-weight:700;line-height:1.35}
     <article class="story">
       <span class="rank">08</span>
       <div>
-        <h2 class="story-title">OpenPilot 1.0 — end-to-end neural planner ခွဲခြမ်းချက် (ဆက်လက်ဆောင်းပါး)</h2>
-        <span class="src">blog.comma.ai</span>
+        <h2 class="story-title">Gmail SMTP "Send As" — third-party domain အတွက် ဆက်လက်ထောက်ပံ့မှု</h2>
+        <span class="src">support.google.com</span>
         <div class="body">
           <span class="label">အကျဉ်းချုပ်</span>
-          <p>OpenPilot 1.0 architecture ၏ နည်းပညာဆိုင်ရာ ခွဲခြမ်းချက် ဖြစ်သည်။ CAN bus actuation jitter၊ direct vision-to-control latent space တွင် latency လျှော့ချမှုနှင့် longitudinal/lateral policy ကို ပေါင်းစပ် training ပြုလုပ်ပုံတို့ကို ဖော်ပြသည်။</p>
+          <p>Google က mail routing infrastructure roadmap ကို ရှင်းလင်းထားသည်။ Consumer POP/IMAP web import ကိရိယာ အဟောင်းများကို ရပ်ဆိုင်းရန် စီစဉ်ထားသော်လည်း third-party domain relay နှင့် custom SMTP "Send As" ကို ဆက်လက်ထောက်ပံ့မည်ဟု အတည်ပြုထားသည်။</p>
           <span class="label">နည်းပညာ အချက်များ</span>
           <ul class="specs">
-            <li>CAN bus actuation jitter</li>
-            <li>Vision-to-control latent space latency</li>
-            <li>Unified longitudinal and lateral policy</li>
-            <li>End-to-end neural planner</li>
+            <li>Third-party domain relay</li>
+            <li>Custom SMTP "Send As"</li>
+            <li>Legacy POP/IMAP web import deprecation</li>
+            <li>Mail routing infrastructure</li>
           </ul>
         </div>
         <div class="links">
-          <a href="https://blog.comma.ai/openpilot1.0/">မူရင်းဘလော့ဂ် ↗</a>
+          <a href="https://support.google.com/mail/answer/17101213?hl=en">မူရင်း support ပေါ်စ် ↗</a>
         </div>
       </div>
     </article>
